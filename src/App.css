@@ -1,0 +1,43 @@
+body {
+background-image: url('/background.jpg');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+min-height: 100vh;
+}
+
+.unit-select__control {
+  background: rgba(15, 23, 42, 0.6) !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  border-radius: 20px !important;
+  box-shadow: none !important;
+  min-height: 36px !important;
+}
+
+.unit-select__single-value,
+.unit-select__dropdown-indicator {
+  color: white !important;
+}
+
+.unit-select__menu {
+  background: #0f172a !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+}
+
+.unit-select__option {
+  color: white !important;
+  cursor: pointer;
+}
+
+.unit-select__option--is-focused {
+  background: #475569 !important;
+}
+
+.unit-select__option--is-selected {
+  background: #334155 !important;
+}
+
+.unit-select__indicator-separator {
+  display: none;
+}
