@@ -1,6 +1,5 @@
 function DateDisplay() {
   const date = new Date();
-
   return (
     <div className="text-center text-white text-lg mt-8">
       {date.toLocaleDateString('en-US', {

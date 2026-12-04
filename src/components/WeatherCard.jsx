@@ -15,7 +15,6 @@ function WeatherCard({ weather, unit }) {
           </span>
           <img
             src={iconUrl}
-            alt={weather.weather[0].main}
             className="w-16 h-16"
           />
           <span className="text-lg font-medium">
@@ -23,7 +22,6 @@ function WeatherCard({ weather, unit }) {
           </span>
         </div>
       </div>
-
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-black/35 backdrop-blur-md rounded-xl px-6 py-4 text-center text-sm">
         <div>
           <p className="font-semibold">
